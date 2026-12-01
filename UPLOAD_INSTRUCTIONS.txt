@@ -1,0 +1,11 @@
+GitHub Release & Download Page Publishing Steps (for https://github.com/pradeepkole/uiic-renewal-updates)
+=========================================================================================
+
+1. Go to GitHub -> Create a PUBLIC repository named 'uiic-renewal-updates' (only once).
+2. Create a new Release with Tag 'v2.0.0' and attach:
+   - UIIC_Renewal_Suite_Update.zip  (37104872 bytes, SHA256: 68d70c96dbd4196f64857ec6fdfdec363619c1e82cfe705ec1818c28b9f56456)
+3. Commit/upload 'version.json', 'index.html', and the 'assets/' folder into 'main' branch root.
+4. Turn on GitHub Pages once: Repo Settings -> Pages -> Deploy from branch 'main' / '/ (root)'.
+5. Share this single Marathi download link with any new customer: https://pradeepkole.github.io/uiic-renewal-updates/
+   Existing customers can also click '🔄 अपडेट तपासा' in Main Menu (or run Update_Software.bat)
+   to auto-download, verify SHA-256, preserve their Excel/license data, and restart!

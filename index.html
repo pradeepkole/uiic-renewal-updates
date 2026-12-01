@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>विमा पॉलिसी रिन्युअल WhatsApp आणि फॉलोअप सॉफ्टवेअर — डाउनलोड (Search Computers)</title>
+<style>
+  :root {
+    --navy: #1F4E78;
+    --navy-dark: #143654;
+    --green: #16a34a;
+    --green-dark: #15803d;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #cbd5e1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Nirmala UI', 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+  }
+  .topbar {
+    background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+    color: #fff;
+    padding: 18px 20px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.16);
+  }
+  .topbar-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .brand-title h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .brand-title p {
+    margin: 4px 0 0 0;
+    font-size: 13px;
+    color: #dbeafe;
+  }
+  .dev-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.12);
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.22);
+  }
+  .dev-badge span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #e2e8f0;
+  }
+  .dev-logo-box {
+    background: #fff;
+    border-radius: 6px;
+    padding: 4px 7px;
+    display: flex;
+    align-items: center;
+  }
+  .dev-logo-box img {
+    height: 36px;
+    width: auto;
+    display: block;
+  }
+  .container {
+    max-width: 980px;
+    margin: 22px auto 34px;
+    padding: 0 16px;
+  }
+  .hero {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 24px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    margin-bottom: 18px;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .pill {
+    display: inline-block;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background: #dbeafe;
+    color: #1e3a8a;
+  }
+  .pill.green {
+    background: #dcfce7;
+    color: #166534;
+  }
+  .hero h2 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: var(--navy);
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin: 18px 0 12px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.1s ease, background 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-download {
+    background: var(--green);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(22, 163, 74, 0.28);
+  }
+  .btn-download:hover { background: var(--green-dark); }
+  .btn-store {
+    background: #0f766e;
+    color: #fff;
+  }
+  .btn-store:hover { background: #115e59; }
+  .meta-line {
+    font-size: 13px;
+    color: var(--muted);
+    word-break: break-all;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  }
+  .card h3 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: var(--navy);
+  }
+  .steps {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .steps li {
+    margin-bottom: 9px;
+    font-size: 14px;
+  }
+  .warn-box {
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    color: #92400e;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    margin-top: 12px;
+  }
+  .notes-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+  }
+  footer {
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 22px;
+  }
+  code {
+    background: #e2e8f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-title">
+        <h1>🛡️ विमा पॉलिसी रिन्युअल WhatsApp आणि फॉलोअप सॉफ्टवेअर</h1>
+        <p>United India Insurance Advisors साठी १००% सुरक्षित मराठी डेस्कटॉप ऑटोमेशन</p>
+      </div>
+      <div class="dev-badge">
+        <span>Designed &amp; Developed by</span>
+        <div class="dev-logo-box">
+          <img src="assets/search_computers_logo_lg.png" alt="Search Computers"
+               onerror="this.parentElement.innerHTML='<b style=&quot;color:#008fd5&quot;>Search Computers</b>'">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badges">
+        <span class="pill" id="badge-ver">नवीन आवृत्ती: v2.0.0</span>
+        <span class="pill green">Windows 10 / 11 (64-bit)</span>
+        <span class="pill">No Python Required</span>
+      </div>
+      <h2>नवीन सॉफ्टवेअर डाउनलोड केंद्र</h2>
+      <p style="margin:0;color:#334155;">
+        खालील हिरव्या बटणावर क्लिक करून सॉफ्टवेअर पॅकेज डाउनलोड करा. इन्स्टॉलेशन पूर्णपणे सोपे आणि मराठीत आहे.
+      </p>
+
+      <div class="cta-row">
+        <a id="btn-download" class="btn btn-download" href="https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.0.0/UIIC_Renewal_Suite_Update.zip">
+          ⬇️ सॉफ्टवेअर डाउनलोड करा (<span id="dl-ver">v2.0.0</span>)
+        </a>
+        <a class="btn btn-store" href="https://apps.microsoft.com/detail/9NKSQGP7F2NH" target="_blank" rel="noopener">
+          📱 WhatsApp Desktop App (Microsoft Store)
+        </a>
+      </div>
+
+      <div class="meta-line" id="meta-line">
+        दिनांक: 2026-12-01 &nbsp;|&nbsp; आकार: ~35.4 MB &nbsp;|&nbsp; SHA-256: <code id="sha-val">68d70c96dbd4196f64857ec6...</code>
+      </div>
+
+      <div class="warn-box">
+        <strong>ℹ️ Windows सूचना आल्यास घाबरू नका:</strong><br>
+        नवीन PC वर सॉफ्टवेअर पहिल्यांदा उघडताना Windows ने <em>"Windows protected your PC"</em> दाखवल्यास फक्त
+        <strong>More info</strong> वर क्लिक करून <strong>Run anyway</strong> दाबा.
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h3>📋 नवीन PC वर सेटअप करण्याच्या ४ सोप्या पायऱ्या</h3>
+        <ol class="steps">
+          <li><strong>WhatsApp लॉगिन:</strong> PC वर Microsoft Store मधून <strong>WhatsApp Desktop App</strong> इन्स्टॉल करून तुमच्या मोबाईलने QR स्कॅन करा.</li>
+          <li><strong>डाउनलोड व Extract:</strong> वरील <strong>"सॉफ्टवेअर डाउनलोड करा"</strong> बटणावर क्लिक करा. डाउनलोड झालेल्या <code>.zip</code> फाईलवर <em>Right-Click &rarr; Extract All</em> करा.</li>
+          <li><strong>सॉफ्टवेअर उघडा:</strong> काढलेल्या फोल्डरमधील <code>0_Open_Software_Menu.bat</code> वर डबल-क्लिक करा.</li>
+          <li><strong>लायसन्स अ‍ॅक्टिव्हेशन:</strong> स्क्रीनवर दिसणारा तुमचा <strong>Machine ID</strong> कॉपी करून <strong>Search Computers</strong> कडे WhatsApp वर पाठवा आणि मिळालेली License Key टाकून <strong>Activate</strong> करा.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h3>✨ या आवृत्तीमधील नवीन वैशिष्ट्ये (<span id="notes-ver">v2.0.0</span>)</h3>
+        <div class="notes-box" id="notes-box">• आकर्षक मराठी GUI (काळ्या CMD विंडोशिवाय)<br>• .xls / .xlsx / .csv / .xml मल्टी-महिना मर्ज व मासिक Renewed बॅकअप्स<br>• Search Computers ब्रँडिंग आणि ऑनलाइन १-क्लिक अपडेटर</div>
+        <h3 style="margin-top:16px;">🔄 भविष्यातील ऑनलाइन अपडेट्स</h3>
+        <p style="margin:0;font-size:14px;color:#334155;">
+          एकदा सेटअप केल्यानंतर पुन्हा कधीही मॅन्युअल डाउनलोडची गरज नाही! मुख्य मेनूमधील
+          <strong>"🔄 अपडेट तपासा"</strong> बटणावरून तुमचा Excel डेटा आणि लायसन्स सुरक्षित ठेवून
+          १-क्लिकमध्ये नवीन अपडेट मिळेल.
+        </p>
+      </section>
+    </div>
+
+    <footer>
+      Designed &amp; Developed by <strong>Search Computers</strong> &nbsp;|&nbsp; GitHub Releases: <code>pradeepkole/uiic-renewal-updates</code>
+    </footer>
+  </main>
+
+<script>
+const FALLBACK_MANIFEST = {"version": "2.0.0", "released_on": "2026-12-01", "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.0.0/UIIC_Renewal_Suite_Update.zip", "sha256": "68d70c96dbd4196f64857ec6fdfdec363619c1e82cfe705ec1818c28b9f56456", "size_bytes": 37104872, "notes_mr": "• आकर्षक मराठी GUI (काळ्या CMD विंडोशिवाय)\n• .xls / .xlsx / .csv / .xml मल्टी-महिना मर्ज व मासिक Renewed बॅकअप्स\n• Search Computers ब्रँडिंग आणि ऑनलाइन १-क्लिक अपडेटर"};
+fetch('./version.json?t=' + Date.now())
+  .then(r => r.ok ? r.json() : FALLBACK_MANIFEST)
+  .catch(() => FALLBACK_MANIFEST)
+  .then(data => {
+    if (!data || !data.version) return;
+    const v = 'v' + String(data.version).replace(/^v/i, '');
+    document.getElementById('badge-ver').textContent = 'नवीन आवृत्ती: ' + v;
+    document.getElementById('dl-ver').textContent = v;
+    document.getElementById('notes-ver').textContent = v;
+    if (data.download_url) {
+      document.getElementById('btn-download').href = data.download_url;
+    }
+    if (data.notes_mr) {
+      document.getElementById('notes-box').innerHTML = String(data.notes_mr)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>');
+    }
+    const mb = data.size_bytes ? (data.size_bytes / (1024 * 1024)).toFixed(1) + ' MB' : '-';
+    const shaShort = data.sha256 ? String(data.sha256).slice(0, 24) + '...' : '-';
+    document.getElementById('meta-line').innerHTML =
+      'दिनांक: ' + (data.released_on || '-') + ' &nbsp;|&nbsp; आकार: ~' + mb +
+      ' &nbsp;|&nbsp; SHA-256: <code>' + shaShort + '</code>';
+  });
+</script>
+</body>
+</html>
