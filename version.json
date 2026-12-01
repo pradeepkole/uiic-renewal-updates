@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "released_on": "2026-12-01",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.0.0/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "68d70c96dbd4196f64857ec6fdfdec363619c1e82cfe705ec1818c28b9f56456",
-  "size_bytes": 37104872,
-  "notes_mr": "• आकर्षक मराठी GUI (काळ्या CMD विंडोशिवाय)\n• .xls / .xlsx / .csv / .xml मल्टी-महिना मर्ज व मासिक Renewed बॅकअप्स\n• Search Computers ब्रँडिंग आणि ऑनलाइन १-क्लिक अपडेटर"
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.0.1/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "773d0b4aeef402a0d583738348948d1b6a73b037231af10847dbdf27f577de21",
+  "size_bytes": 37112552,
+  "notes_mr": "• WhatsApp WebView2 अ‍ॅप अजिबात हँग न होता झटपट पाठवण्याची सुधारणा\n• आधीपासून उघडलेल्या WhatsApp साठी अनावश्यक प्रतीक्षा काढली\n• डबल CHK कोड क्लीनअप व पहिली चॅट उघडेपर्यंत डायनॅमिक प्रतीक्षा"
 }
