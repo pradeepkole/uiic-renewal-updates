@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1",
-  "released_on": "2026-12-01",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.0.1/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "773d0b4aeef402a0d583738348948d1b6a73b037231af10847dbdf27f577de21",
-  "size_bytes": 37112552,
-  "notes_mr": "• WhatsApp WebView2 अ‍ॅप अजिबात हँग न होता झटपट पाठवण्याची सुधारणा\n• आधीपासून उघडलेल्या WhatsApp साठी अनावश्यक प्रतीक्षा काढली\n• डबल CHK कोड क्लीनअप व पहिली चॅट उघडेपर्यंत डायनॅमिक प्रतीक्षा"
+  "version": "2.0.2",
+  "released_on": "2026-12-02",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.0.2/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "d4956f120592b1fe0f9f4b3aa11d7a2bfc1eb306c2fd75cbf216c8edd81d1ff0",
+  "size_bytes": 37116115,
+  "notes_mr": "• Taskbar व बॅकग्राउंडमध्ये लपलेले WhatsApp थेट समोर आणण्याची सोय (shell:AppsFolder व SW_RESTORE)\n• 'WhatsApp App उघडा' नंतर ३० सेकंद ऑटो-तपासणी व 'पुन्हा तपासा' अचूक प्रोसेस ओळख\n• WhatsApp WebView2 हँग न होता झटपट मेसेज पाठवणे व अद्ययावत मॅन्युअल"
 }
