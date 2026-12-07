@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
-  "released_on": "2026-12-02",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.0.2/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "d4956f120592b1fe0f9f4b3aa11d7a2bfc1eb306c2fd75cbf216c8edd81d1ff0",
-  "size_bytes": 37116115,
-  "notes_mr": "• Taskbar व बॅकग्राउंडमध्ये लपलेले WhatsApp थेट समोर आणण्याची सोय (shell:AppsFolder व SW_RESTORE)\n• 'WhatsApp App उघडा' नंतर ३० सेकंद ऑटो-तपासणी व 'पुन्हा तपासा' अचूक प्रोसेस ओळख\n• WhatsApp WebView2 हँग न होता झटपट मेसेज पाठवणे व अद्ययावत मॅन्युअल"
+  "version": "2.1.0",
+  "released_on": "2026-12-07",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.1.0/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "f99e98b0fc796ada786cccca5a7aa95b7d3e53cdf802344dfdaa65c48bacac45",
+  "size_bytes": 37289504,
+  "notes_mr": "• प्रोफेशनल CRM फॉलोअप कॉलिंग (Treeview यादी, प्रोफाईल कार्ड, कॉपी/WhatsApp, रंगीत बटणे व Ctrl+Enter)\n• '🚗 गाडी विकली' (ऐच्छिक नवीन गाडी चौकशी) व '🏢 दुसरीकडे केले' (पुढील वर्ष Recall)\n• ४ स्वच्छ शीट्ससह साधा Excel रिपोर्ट Export, FAILED ऑटो-रीट्राय व निश्चित '🏠 मुख्य मेनू'"
 }
