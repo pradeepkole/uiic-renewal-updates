@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "released_on": "2026-12-08",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.0/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "84f00fff4120d91349c71714db12d03577f434a78c15e7173b19fe59c7437520",
-  "size_bytes": 37340820,
-  "notes_mr": "• ३ भाषांमध्ये संपूर्ण सॉफ्टवेअर (मराठी / हिन्दी / English) — भाषा कायम सेव्ह व मुख्य मेनूवरून थेट बदल\n• स्टार्टअप ऑटो-अपडेट सूचना (नवीन अपडेट असल्यास स्क्रीनवर Yes / No विचारते)\n• ३-भाषी WhatsApp मेसेजेस, साधा ४-शीट Excel रिपोर्ट, Dashboard_Guide, HTML पॅनेल व वापरकर्ता पुस्तिका"
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.1/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "86a19fdde314aa45941909ceed6456a9eae3c2eff6cdc99f7939cca65f2ba654",
+  "size_bytes": 37477117,
+  "notes_mr": "• सर्व Windows PC वर विना-SSL त्रुटी सुरक्षित १-क्लिक ऑनलाइन अपडेट (certifi + Windows SChannel सुधारणा)\n• मराठी, हिन्दी आणि English या ३ भाषांत संपूर्ण सॉफ्टवेअर, मेसेजेस, Excel रिपोर्ट व पुस्तिका\n• मुख्य मेनू उघडतानाच नवीन अपडेट तपासणी (Yes/No विचारते)\n• कायमस्वरूपी भाषा जतन (पुन्हा पुन्हा निवडण्याची गरज नाही)"
 }
