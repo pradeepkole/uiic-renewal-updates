@@ -248,20 +248,92 @@
     border-radius: 4px;
     font-size: 12px;
   }
+  .topbar-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: rgba(255,255,255,0.14);
+    padding: 4px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.22);
+  }
+  .lang-btn {
+    border: none;
+    background: transparent;
+    color: #e2e8f0;
+    padding: 6px 11px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .lang-btn:hover { background: rgba(255,255,255,0.18); color: #fff; }
+  .lang-btn.active { background: #fbbf24; color: #0f172a; }
+  .features-section {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 20px 22px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    margin-bottom: 18px;
+  }
+  .features-section h2 {
+    margin: 0 0 14px 0;
+    font-size: 18px;
+    color: var(--navy);
+  }
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .feat-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-top: 3px solid var(--navy);
+    border-radius: 10px;
+    padding: 13px 14px;
+  }
+  .feat-item h4 {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    color: #0f172a;
+  }
+  .feat-item p {
+    margin: 0;
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.48;
+  }
 </style>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-title">
-        <h1>🛡️ विमा पॉलिसी रिन्युअल WhatsApp आणि फॉलोअप सॉफ्टवेअर</h1>
-        <p>United India Insurance Advisors साठी १००% सुरक्षित मराठी डेस्कटॉप ऑटोमेशन</p>
+        <h1 id="t-brand-title">🛡️ विमा पॉलिसी रिन्युअल WhatsApp आणि फॉलोअप सॉफ्टवेअर</h1>
+        <p id="t-brand-sub">United India Insurance Advisors साठी १००% सुरक्षित ३-भाषी डेस्कटॉप ऑटोमेशन</p>
       </div>
-      <div class="dev-badge">
-        <span>Designed &amp; Developed by</span>
-        <div class="dev-logo-box">
-          <img src="assets/search_computers_logo_lg.png" alt="Search Computers"
-               onerror="this.parentElement.innerHTML='<b style=&quot;color:#008fd5&quot;>Search Computers</b>'">
+      <div class="topbar-right">
+        <div class="lang-switch" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="mr" onclick="setPageLang('mr')">मराठी</button>
+          <button type="button" class="lang-btn" data-lang="hi" onclick="setPageLang('hi')">हिन्दी</button>
+          <button type="button" class="lang-btn" data-lang="en" onclick="setPageLang('en')">English</button>
+        </div>
+        <div class="dev-badge">
+          <span>Designed &amp; Developed by</span>
+          <div class="dev-logo-box">
+            <img src="assets/search_computers_logo_lg.png" alt="Search Computers"
+                 onerror="this.parentElement.innerHTML='<b style=&quot;color:#008fd5&quot;>Search Computers</b>'">
+          </div>
         </div>
       </div>
     </div>
@@ -271,19 +343,20 @@
     <section class="hero">
       <div class="badges">
         <span class="pill" id="badge-ver">नवीन आवृत्ती: v2.2.0</span>
-        <span class="pill green">Windows 10 / 11 (64-bit)</span>
-        <span class="pill">No Python Required</span>
+        <span class="pill green" id="t-pill-os">Windows 10 / 11 (64-bit)</span>
+        <span class="pill" id="t-pill-py">मराठी • हिन्दी • English</span>
+        <span class="pill" id="t-pill-nopy">No Python Required</span>
       </div>
-      <h2>नवीन सॉफ्टवेअर डाउनलोड केंद्र</h2>
-      <p style="margin:0;color:#334155;">
-        खालील हिरव्या बटणावर क्लिक करून सॉफ्टवेअर पॅकेज डाउनलोड करा. इन्स्टॉलेशन पूर्णपणे सोपे आणि मराठीत आहे.
+      <h2 id="t-hero-title">नवीन सॉफ्टवेअर डाउनलोड केंद्र</h2>
+      <p id="t-hero-desc" style="margin:0;color:#334155;">
+        खालील हिरव्या बटणावर क्लिक करून सॉफ्टवेअर पॅकेज डाउनलोड करा. इन्स्टॉलेशन पूर्णपणे सोपे असून मराठी, हिंदी व इंग्रजी या ३ भाषांत उपलब्ध आहे.
       </p>
 
       <div class="cta-row">
         <a id="btn-download" class="btn btn-download" href="https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.0/UIIC_Renewal_Suite_Update.zip">
-          ⬇️ सॉफ्टवेअर डाउनलोड करा (<span id="dl-ver">v2.2.0</span>)
+          <span id="t-dl-lbl">⬇️ सॉफ्टवेअर डाउनलोड करा</span> (<span id="dl-ver">v2.2.0</span>)
         </a>
-        <a class="btn btn-store" href="https://apps.microsoft.com/detail/9NKSQGP7F2NH" target="_blank" rel="noopener">
+        <a class="btn btn-store" href="https://apps.microsoft.com/detail/9NKSQGP7F2NH" target="_blank" rel="noopener" id="t-store-btn">
           📱 WhatsApp Desktop App (Microsoft Store)
         </a>
       </div>
@@ -292,17 +365,22 @@
         दिनांक: 2026-12-08 &nbsp;|&nbsp; आकार: ~35.6 MB &nbsp;|&nbsp; SHA-256: <code id="sha-val">84f00fff4120d91349c71714...</code>
       </div>
 
-      <div class="warn-box">
+      <div class="warn-box" id="t-warn-box">
         <strong>ℹ️ Windows सूचना आल्यास घाबरू नका:</strong><br>
         नवीन PC वर सॉफ्टवेअर पहिल्यांदा उघडताना Windows ने <em>"Windows protected your PC"</em> दाखवल्यास फक्त
         <strong>More info</strong> वर क्लिक करून <strong>Run anyway</strong> दाबा.
       </div>
     </section>
 
+    <section class="features-section">
+      <h2 id="t-feat-heading">🌟 सॉफ्टवेअरची संपूर्ण वैशिष्ट्ये (All Key Features)</h2>
+      <div class="features-grid" id="features-grid"></div>
+    </section>
+
     <div class="grid">
       <section class="card">
-        <h3>📋 नवीन PC वर सेटअप करण्याच्या ४ सोप्या पायऱ्या</h3>
-        <ol class="steps">
+        <h3 id="t-steps-heading">📋 नवीन PC वर सेटअप करण्याच्या ४ सोप्या पायऱ्या</h3>
+        <ol class="steps" id="t-steps-list">
           <li><strong>WhatsApp लॉगिन:</strong> PC वर Microsoft Store मधून <strong>WhatsApp Desktop App</strong> इन्स्टॉल करून तुमच्या मोबाईलने QR स्कॅन करा.</li>
           <li><strong>डाउनलोड व Extract:</strong> वरील <strong>"सॉफ्टवेअर डाउनलोड करा"</strong> बटणावर क्लिक करा. डाउनलोड झालेल्या <code>.zip</code> फाईलवर <em>Right-Click &rarr; Extract All</em> करा.</li>
           <li><strong>सॉफ्टवेअर उघडा:</strong> काढलेल्या फोल्डरमधील <code>0_Open_Software_Menu.bat</code> वर डबल-क्लिक करा.</li>
@@ -311,62 +389,239 @@
       </section>
 
       <section class="card">
-        <h3>✨ या आवृत्तीमधील नवीन वैशिष्ट्ये (<span id="notes-ver">v2.2.0</span>)</h3>
+        <h3><span id="t-notes-heading">✨ या आवृत्तीमधील नवीन वैशिष्ट्ये</span> (<span id="notes-ver">v2.2.0</span>)</h3>
         <div class="notes-box" id="notes-box">• ३ भाषांमध्ये संपूर्ण सॉफ्टवेअर (मराठी / हिन्दी / English) — भाषा कायम सेव्ह व मुख्य मेनूवरून थेट बदल<br>• स्टार्टअप ऑटो-अपडेट सूचना (नवीन अपडेट असल्यास स्क्रीनवर Yes / No विचारते)<br>• ३-भाषी WhatsApp मेसेजेस, साधा ४-शीट Excel रिपोर्ट, Dashboard_Guide, HTML पॅनेल व वापरकर्ता पुस्तिका</div>
-        <h3 style="margin-top:16px;">🔄 भविष्यातील ऑनलाइन अपडेट्स</h3>
-        <p style="margin:0;font-size:14px;color:#334155;">
-          एकदा सेटअप केल्यानंतर पुन्हा कधीही मॅन्युअल डाउनलोडची गरज नाही! मुख्य मेनूमधील
-          <strong>"🔄 अपडेट तपासा"</strong> बटणावरून तुमचा Excel डेटा आणि लायसन्स सुरक्षित ठेवून
-          १-क्लिकमध्ये नवीन अपडेट मिळेल.
+        <h3 style="margin-top:16px;" id="t-upd-heading">🔄 स्टार्टअप व ऑनलाइन अपडेट्स</h3>
+        <p style="margin:0;font-size:14px;color:#334155;" id="t-upd-desc">
+          एकदा सेटअप केल्यानंतर पुन्हा मॅन्युअल डाउनलोडची गरज नाही! अ‍ॅप सुरू होताच नवीन अपडेट असल्यास विचारेल (Yes/No), तसेच मुख्य मेनूमधील
+          <strong>"🔄 अपडेट तपासा"</strong> बटणावरून तुमचा Excel डेटा, भाषा आणि लायसन्स सुरक्षित ठेवून १-क्लिक अपडेट मिळेल.
         </p>
       </section>
     </div>
 
     <section class="support-card">
       <div class="support-info">
-        <h3>📞 इन्स्टॉलेशन व लायसन्स सपोर्ट (Installation &amp; Support)</h3>
-        <p>नवीन PC वर इन्स्टॉलेशन मदत, Machine ID वरून License Key घेण्यासाठी किंवा तांत्रिक मदतीसाठी संपर्क साधा:</p>
-        <div class="support-num">📱 Search Computers Helpline: 9822681814</div>
-        <div style="margin-top:4px;font-size:13px;font-weight:700;color:#0f766e;">🕒 ऑफिस सपोर्ट वेळ (Office Support Time): सकाळी १०:०० ते सायंकाळी ६:०० (10:00 AM – 6:00 PM)</div>
+        <h3 id="t-sup-heading">📞 इन्स्टॉलेशन व लायसन्स सपोर्ट (Installation &amp; Support)</h3>
+        <p id="t-sup-desc">नवीन PC वर इन्स्टॉलेशन मदत, Machine ID वरून License Key घेण्यासाठी किंवा तांत्रिक मदतीसाठी संपर्क साधा:</p>
+        <div class="support-num" id="t-sup-num">📱 Search Computers Helpline: 9822681814</div>
+        <div style="margin-top:4px;font-size:13px;font-weight:700;color:#0f766e;" id="t-sup-time">🕒 ऑफिस सपोर्ट वेळ (Office Support Time): सकाळी १०:०० ते सायंकाळी ६:०० (10:00 AM – 6:00 PM)</div>
       </div>
       <div class="support-actions">
-        <a class="btn btn-wa" href="https://wa.me/919822681814?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20Search%20Computers%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20UIIC%20%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%85%E0%A4%B0%20Installation%20%2F%20License%20Key%20%E0%A4%AC%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A4%B2%20%E0%A4%AE%E0%A4%A6%E0%A4%A4%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener">
+        <a id="t-btn-wa" class="btn btn-wa" href="https://wa.me/919822681814?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0%20Search%20Computers%2C%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20UIIC%20%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%85%E0%A4%B0%20Installation%20%2F%20License%20Key%20%E0%A4%AC%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A4%B2%20%E0%A4%AE%E0%A4%A6%E0%A4%A4%20%E0%A4%B9%E0%A4%B5%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener">
           💬 WhatsApp: 9822681814
         </a>
-        <a class="btn btn-call" href="tel:+919822681814">
+        <a id="t-btn-call" class="btn btn-call" href="tel:+919822681814">
           📞 कॉल करा: 9822681814
         </a>
       </div>
     </section>
 
-    <footer>
+    <footer id="t-footer">
       Designed &amp; Developed by <strong>Search Computers</strong> &nbsp;|&nbsp; Installation &amp; Support (WhatsApp / Call): <strong>9822681814</strong> (वेळ: सकाळी १०:०० ते सायंकाळी ६:००) &nbsp;|&nbsp; GitHub: <code>pradeepkole/uiic-renewal-updates</code>
     </footer>
   </main>
 
 <script>
 const FALLBACK_MANIFEST = {"version": "2.2.0", "released_on": "2026-12-08", "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.0/UIIC_Renewal_Suite_Update.zip", "sha256": "84f00fff4120d91349c71714db12d03577f434a78c15e7173b19fe59c7437520", "size_bytes": 37340820, "notes_mr": "• ३ भाषांमध्ये संपूर्ण सॉफ्टवेअर (मराठी / हिन्दी / English) — भाषा कायम सेव्ह व मुख्य मेनूवरून थेट बदल\n• स्टार्टअप ऑटो-अपडेट सूचना (नवीन अपडेट असल्यास स्क्रीनवर Yes / No विचारते)\n• ३-भाषी WhatsApp मेसेजेस, साधा ४-शीट Excel रिपोर्ट, Dashboard_Guide, HTML पॅनेल व वापरकर्ता पुस्तिका"};
+const REPO_NAME = "pradeepkole/uiic-renewal-updates";
+let currentManifest = FALLBACK_MANIFEST;
+
+const I18N = {
+  mr: {
+    docTitle: 'विमा पॉलिसी रिन्युअल WhatsApp आणि फॉलोअप सॉफ्टवेअर — डाउनलोड (Search Computers)',
+    brandTitle: '🛡️ विमा पॉलिसी रिन्युअल WhatsApp आणि फॉलोअप सॉफ्टवेअर',
+    brandSub: 'United India Insurance Advisors साठी १००% सुरक्षित ३-भाषी डेस्कटॉप ऑटोमेशन',
+    badgePrefix: 'नवीन आवृत्ती: ',
+    heroTitle: 'नवीन सॉफ्टवेअर डाउनलोड केंद्र',
+    heroDesc: 'खालील हिरव्या बटणावर क्लिक करून सॉफ्टवेअर पॅकेज डाउनलोड करा. इन्स्टॉलेशन पूर्णपणे सोपे असून मराठी, हिंदी व इंग्रजी या ३ भाषांत उपलब्ध आहे.',
+    dlLbl: '⬇️ सॉफ्टवेअर डाउनलोड करा',
+    storeBtn: '📱 WhatsApp Desktop App (Microsoft Store)',
+    dateLbl: 'दिनांक',
+    sizeLbl: 'आकार',
+    warnBox: '<strong>ℹ️ Windows सूचना आल्यास घाबरू नका:</strong><br>नवीन PC वर सॉफ्टवेअर पहिल्यांदा उघडताना Windows ने <em>"Windows protected your PC"</em> दाखवल्यास फक्त <strong>More info</strong> वर क्लिक करून <strong>Run anyway</strong> दाबा.',
+    featHeading: '🌟 सॉफ्टवेअरची संपूर्ण वैशिष्ट्ये (Complete Software Features)',
+    features: [
+      ['🌐 ३ भाषांमध्ये संपूर्ण सॉफ्टवेअर', 'मुख्य मेनूवरून मराठी, हिन्दी किंवा English निवडा — निवडलेली भाषा कायम राहते आणि सर्व स्क्रीन, WhatsApp मेसेज, Excel रिपोर्ट व पुस्तिका त्याच भाषेत चालतात.'],
+      ['📅 ७-टप्प्यांचे ऑटो WhatsApp रिमाइंडर्स', 'प्रत्येक पॉलिसीसाठी मुदतीपूर्वी ३०, २१, १५, ७, ५, ३ आणि १ दिवस आधी वैयक्तिकृत मराठी/हिंदी/इंग्रजी रिन्युअल मेसेज पाठवले जातात.'],
+      ['📞 प्रोफेशनल CRM फॉलोअप कॉलिंग', 'सुटसुटीत Treeview यादी, ग्राहक प्रोफाईल कार्ड (📋 कॉपी, 💬 WhatsApp, वाहन/मुदत/प्रीमियम चिप्स), दैनंदिन KPI व मुदत संपलेल्या केसेस आजच्या यादीत कायम दिसतात.'],
+      ['🚗 गाडी विकली व 🏢 दुसरीकडे रिन्युअल ट्रॅकिंग', 'गाडी विकली असल्यास WhatsApp बंद होऊन ऐच्छिक "नवीन गाडी चौकशी" तारीख देता येते; दुसरीकडे रिन्युअल केल्यास पुढील वर्षीची Recall तारीख आपोआप सेट व जतन राहते.'],
+      ['📊 साधा ४-शीट Excel रिपोर्ट & सुरक्षित मर्ज', 'Followup_Schedule, Next_Year_Recall, Vehicle_Sold व Renewed_Policies रिपोर्ट Export तसेच .xls/.xlsx/.csv/.xml मासिक मर्ज व स्वयंचलित बॅकअप.'],
+      ['🛡️ अकाउंट सुरक्षा व स्मार्ट ऑटो-रीट्राय', 'दोन मेसेजेसमध्ये १५–२५ सेकंद अंतर, ३५ मेसेज मर्यादा, डबल-CHK NO_WHATSAPP पडताळणी आणि अयशस्वी (FAILED) मेसेजेससाठी कमाल ३ ऑटो-रीट्राय.'],
+      ['⚙️ रोजचे ऑटो शेड्यूल + प्रिव्ह्यू / टेस्ट मोड', 'ठरलेल्या वेळी Windows Task Scheduler ने आपोआप मेसेजेस जातात (लॅपटॉप बंद असल्यास नंतर मिस-कव्हर). पाठवण्यापूर्वी प्रिव्ह्यू व टेस्ट मोडची सोय.'],
+      ['🔄 स्टार्टअप अपडेट (Yes/No) & सपोर्ट', 'सॉफ्टवेअर सुरू होताच नवीन अपडेट असल्यास स्क्रीनवर विचारते; डेटा/लायसन्स सुरक्षित ठेवून १-क्लिक अपडेट व Search Computers तांत्रिक सहाय्य.']
+    ],
+    stepsHeading: '📋 नवीन PC वर सेटअप करण्याच्या ४ सोप्या पायऱ्या',
+    stepsHtml: '<li><strong>WhatsApp लॉगिन:</strong> PC वर Microsoft Store मधून <strong>WhatsApp Desktop App</strong> इन्स्टॉल करून मोबाईलने QR स्कॅन करा.</li><li><strong>डाउनलोड व Extract:</strong> वरील <strong>"सॉफ्टवेअर डाउनलोड करा"</strong> बटणावर क्लिक करा आणि <code>.zip</code> फाईलवर <em>Right-Click &rarr; Extract All</em> करा.</li><li><strong>सॉफ्टवेअर उघडा:</strong> काढलेल्या फोल्डरमधील <code>0_Open_Software_Menu.bat</code> वर डबल-क्लिक करा (वरच्या पट्टीतून मराठी/हिंदी/English निवडता येते).</li><li><strong>लायसन्स अ‍ॅक्टिव्हेशन:</strong> स्क्रीनवरील <strong>Machine ID</strong> कॉपी करून <strong>Search Computers (9822681814)</strong> कडे पाठवा व License Key टाकून <strong>Activate</strong> करा.</li>',
+    notesHeading: '✨ या आवृत्तीमधील नवीन वैशिष्ट्ये',
+    updHeading: '🔄 स्टार्टअप व ऑनलाइन अपडेट्स',
+    updDesc: 'एकदा सेटअप केल्यानंतर पुन्हा मॅन्युअल डाउनलोडची गरज नाही! अ‍ॅप सुरू होताच नवीन अपडेट असल्यास विचारेल (Yes/No), तसेच मुख्य मेनूमधील <strong>"🔄 अपडेट तपासा"</strong> बटणावरून तुमचा Excel डेटा, भाषा आणि लायसन्स सुरक्षित ठेवून १-क्लिक अपडेट मिळेल.',
+    supHeading: '📞 इन्स्टॉलेशन व लायसन्स सपोर्ट (Installation & Support)',
+    supDesc: 'नवीन PC वर इन्स्टॉलेशन मदत, Machine ID वरून License Key घेण्यासाठी किंवा तांत्रिक मदतीसाठी संपर्क साधा:',
+    supNum: '📱 Search Computers Helpline: 9822681814',
+    supTime: '🕒 ऑफिस सपोर्ट वेळ (Office Support Time): सकाळी १०:०० ते सायंकाळी ६:०० (10:00 AM – 6:00 PM)',
+    waText: 'नमस्कार Search Computers, मला UIIC सॉफ्टवेअर Installation / License Key बद्दल मदत हवी आहे.',
+    callBtn: '📞 कॉल करा: 9822681814',
+    footerTime: 'वेळ: सकाळी १०:०० ते सायंकाळी ६:००'
+  },
+  hi: {
+    docTitle: 'बीमा पॉलिसी रिन्यूअल WhatsApp एवं फॉलोअप सॉफ्टवेयर — डाउनलोड (Search Computers)',
+    brandTitle: '🛡️ बीमा पॉलिसी रिन्यूअल WhatsApp एवं फॉलोअप सॉफ्टवेयर',
+    brandSub: 'United India Insurance Advisors के लिए 100% सुरक्षित 3-भाषी डेस्कटॉप ऑटोमेशन',
+    badgePrefix: 'नया संस्करण: ',
+    heroTitle: 'नया सॉफ्टवेयर डाउनलोड केंद्र',
+    heroDesc: 'नीचे दिए हरे बटन पर क्लिक करके सॉफ्टवेयर पैकेज डाउनलोड करें। इंस्टॉलेशन बेहद आसान है और मराठी, हिन्दी व अंग्रेज़ी तीनों भाषाओं में उपलब्ध है।',
+    dlLbl: '⬇️ सॉफ्टवेयर डाउनलोड करें',
+    storeBtn: '📱 WhatsApp Desktop App (Microsoft Store)',
+    dateLbl: 'दिनांक',
+    sizeLbl: 'आकार',
+    warnBox: '<strong>ℹ️ Windows चेतावनी आने पर चिंता न करें:</strong><br>नए PC पर पहली बार खोलते समय यदि <em>"Windows protected your PC"</em> दिखे तो <strong>More info</strong> पर क्लिक करके <strong>Run anyway</strong> दबाएँ।',
+    featHeading: '🌟 सॉफ्टवेयर की संपूर्ण विशेषताएँ (Complete Features)',
+    features: [
+      ['🌐 3 भाषाओं में पूरा सॉफ्टवेयर', 'मुख्य मेनू से मराठी, हिन्दी या English चुनें — चुनी हुई भाषा स्थायी रहती है और सभी स्क्रीन, WhatsApp संदेश, Excel रिपोर्ट और पुस्तिका उसी भाषा में चलते हैं।'],
+      ['📅 7-चरणीय ऑटो WhatsApp रिमाइंडर', 'प्रत्येक पॉलिसी की समाप्ति से 30, 21, 15, 7, 5, 3 और 1 दिन पहले ग्राहक की भाषा में व्यक्तिगत नवीनीकरण संदेश तैयार व भेजे जाते हैं।'],
+      ['📞 प्रोफेशनल CRM फॉलोअप कॉलिंग', 'सुव्यवस्थित Treeview सूची, ग्राहक प्रोफ़ाइल कार्ड (📋 कॉपी, 💬 WhatsApp, वाहन/समाप्ति/प्रीमियम चिप्स), दैनिक KPI व अवधि समाप्त केस हमेशा आज के टैब में दिखते हैं।'],
+      ['🚗 गाड़ी बिकी व 🏢 बाहर रिन्यू ट्रैकिंग', 'गाड़ी बिकने पर WhatsApp तुरंत बंद कर नई गाड़ी पूछताछ की तारीख दे सकते हैं; दूसरी जगह रिन्यू होने पर अगले वर्ष की Recall तिथि अपने आप सेव रहती है।'],
+      ['📊 सरल 4-शीट Excel रिपोर्ट व सुरक्षित मर्ज', 'Followup_Schedule, Next_Year_Recall, Vehicle_Sold और Renewed_Policies रिपोर्ट एक्सपोर्ट साथ ही .xls/.xlsx/.csv/.xml मासिक मर्ज और ऑटो बैकअप।'],
+      ['🛡️ अकाउंट सुरक्षा व स्मार्ट ऑटो-रीट्राई', 'संदेशों के बीच 15–25 सेकंड का अंतर, 35 संदेश/रन सीमा, डबल-CHK NO_WHATSAPP जाँच और असफल (FAILED) संदेशों के लिए 3 ऑटो-रीट्राई।'],
+      ['⚙️ दैनिक ऑटो शेड्यूल + प्रीव्यू / टेस्ट मोड', 'निर्धारित समय पर Windows Task Scheduler से ऑटो संदेश जाते हैं (लैपटॉप बंद हो तो बाद में मिस-कवर)। भेजने से पहले प्रीव्यू व टेस्ट मोड उपलब्ध।'],
+      ['🔄 स्टार्टअप अपडेट (Yes/No) व 3-भाषी गाइड', 'ऐप खुलते ही नया अपडेट होने पर Yes/No पूछता है; Excel डेटा, भाषा व लाइसेंस सुरक्षित रखते हुए 1-क्लिक अपडेट और Search Computers सपोर्ट।']
+    ],
+    stepsHeading: '📋 नए PC पर सेटअप के 4 आसान चरण',
+    stepsHtml: '<li><strong>WhatsApp लॉगिन:</strong> PC पर Microsoft Store से <strong>WhatsApp Desktop App</strong> इंस्टॉल कर मोबाइल से QR स्कैन करें।</li><li><strong>डाउनलोड व Extract:</strong> ऊपर <strong>"सॉफ्टवेयर डाउनलोड करें"</strong> बटन पर क्लिक करें और <code>.zip</code> फ़ाइल पर <em>Right-Click &rarr; Extract All</em> करें।</li><li><strong>सॉफ्टवेयर खोलें:</strong> निकाले गए फ़ोल्डर में <code>0_Open_Software_Menu.bat</code> पर डबल-क्लिक करें (ऊपर से मराठी/हिन्दी/English चुन सकते हैं)।</li><li><strong>लाइसेंस एक्टिवेशन:</strong> स्क्रीन पर दिखने वाला <strong>Machine ID</strong> कॉपी करके <strong>Search Computers (9822681814)</strong> को WhatsApp करें और प्राप्त License Key से <strong>Activate</strong> करें।</li>',
+    notesHeading: '✨ इस संस्करण की नई विशेषताएँ',
+    updHeading: '🔄 स्टार्टअप व ऑनलाइन अपडेट्स',
+    updDesc: 'एक बार सेटअप के बाद बार-बार मैन्युअल डाउनलोड की आवश्यकता नहीं! ऐप खुलते ही नया अपडेट होने पर पूछेगा (Yes/No), साथ ही मुख्य मेनू के <strong>"🔄 अपडेट जाँचें"</strong> से डेटा, भाषा और लाइसेंस सुरक्षित रखकर 1-क्लिक अपडेट मिलता है।',
+    supHeading: '📞 इंस्टॉलेशन व लाइसेंस सपोर्ट (Support)',
+    supDesc: 'नए PC पर सेटअप सहायता, Machine ID से License Key प्राप्त करने या तकनीकी मदद हेतु संपर्क करें:',
+    supNum: '📱 Search Computers Helpline: 9822681814',
+    supTime: '🕒 ऑफिस सपोर्ट समय: सुबह 10:00 से शाम 6:00 बजे तक (10:00 AM – 6:00 PM)',
+    waText: 'नमस्ते Search Computers, मुझे UIIC सॉफ्टवेयर Installation / License Key के लिए सहायता चाहिए।',
+    callBtn: '📞 कॉल करें: 9822681814',
+    footerTime: 'समय: सुबह 10:00 से शाम 6:00'
+  },
+  en: {
+    docTitle: 'UIIC Policy Renewal WhatsApp & Follow-up Suite — Download (Search Computers)',
+    brandTitle: '🛡️ UIIC Policy Renewal WhatsApp & Follow-up Suite',
+    brandSub: '100% Safe 3-Language Desktop Automation for United India Insurance Advisors',
+    badgePrefix: 'Latest Release: ',
+    heroTitle: 'Software Download Center',
+    heroDesc: 'Click the green download button below to get the standalone package. Easy 2-minute setup with full support for Marathi, Hindi, and English.',
+    dlLbl: '⬇️ Download Software',
+    storeBtn: '📱 WhatsApp Desktop App (Microsoft Store)',
+    dateLbl: 'Released',
+    sizeLbl: 'Size',
+    warnBox: '<strong>ℹ️ Windows SmartScreen Notice:</strong><br>When launching for the first time on a new PC, if Windows shows <em>"Windows protected your PC"</em>, simply click <strong>More info</strong> &rarr; <strong>Run anyway</strong>.',
+    featHeading: '🌟 Complete Software Features',
+    features: [
+      ['🌐 Full 3-Language Interface & Messages', 'Pick Marathi, Hindi, or English once from the Main Menu — your choice persists forever across screens, WhatsApp reminders, Excel reports, HTML panel, and User Manual.'],
+      ['📅 7-Stage Auto WhatsApp Reminders', 'Automatically schedules personalized policy reminders at 30, 21, 15, 7, 5, 3, and 1 day before expiry in your selected language.'],
+      ['📞 Professional CRM Follow-up Calling', 'Clean Treeview list, Customer Profile Card (📋 Copy Mobile, 💬 Open WhatsApp, Vehicle/Expiry/Premium chips), daily KPI tracker, and expired unrenewed cases kept visible under Due.'],
+      ['🚗 Vehicle Sold & 🏢 Renewed Elsewhere', 'Stops old policy reminders immediately with optional "New Vehicle Inquiry" dates (+30/+60), and auto-schedules next-year recall preserved permanently across monthly Excel merges.'],
+      ['📊 Simple 4-Sheet Excel Report & Safe Merge', 'One-click Followup_Schedule, Next_Year_Recall, Vehicle_Sold, and Renewed_Policies export plus lossless .xls/.xlsx/.csv/.xml merging and automatic backups.'],
+      ['🛡️ Anti-Ban Guard & Smart Auto-Retry', 'Randomized 15–25s gaps, 35-message batch safety limit, double-CHK NO_WHATSAPP verification, and up to 3 automatic retries for temporary FAILED rows.'],
+      ['⚙️ Daily Auto Schedule + Preview & Test Mode', 'Hands-free Windows Task Scheduler daily runs (with missed-run catch-up if PC was off), plus Preview Today and Test Mode before live sending.'],
+      ['🔄 Startup Update Prompt (Yes/No) & Support', 'Quietly checks updates on launch and asks Yes/No; preserves your Excel data, license, and language with 1-click updates and dedicated Search Computers support.']
+    ],
+    stepsHeading: '📋 4 Easy Setup Steps on a New PC',
+    stepsHtml: '<li><strong>WhatsApp Sign-In:</strong> Install <strong>WhatsApp Desktop App</strong> from the Microsoft Store and scan the QR code from your phone.</li><li><strong>Download &amp; Extract:</strong> Click <strong>"Download Software"</strong> above, then <em>Right-Click &rarr; Extract All</em> on the downloaded <code>.zip</code> file.</li><li><strong>Open Software:</strong> Double-click <code>0_Open_Software_Menu.bat</code> inside the extracted folder (switch Marathi / Hindi / English at top right).</li><li><strong>Activate License:</strong> Copy your <strong>Machine ID</strong>, send it to <strong>Search Computers (9822681814)</strong> on WhatsApp, paste your License Key, and click <strong>Activate</strong>.</li>',
+    notesHeading: '✨ What's New in This Release',
+    updHeading: '🔄 Startup & 1-Click Online Updates',
+    updDesc: 'Once installed, you never need manual re-downloads! The app checks for updates at launch (Yes/No prompt) and via <strong>"🔄 Check Update"</strong> on the Main Menu while keeping all Excel data, language settings, and license untouched.',
+    supHeading: '📞 Installation & License Support',
+    supDesc: 'Need help installing on a new PC or activating a License Key via your Machine ID? Contact us:',
+    supNum: '📱 Search Computers Helpline: 9822681814',
+    supTime: '🕒 Office Support Hours: 10:00 AM – 6:00 PM',
+    waText: 'Hello Search Computers, I need assistance with UIIC Renewal Software Installation / License Key.',
+    callBtn: '📞 Call Now: 9822681814',
+    footerTime: 'Hours: 10:00 AM – 6:00 PM'
+  }
+};
+
+function escHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function renderManifestData(lang) {
+  const t = I18N[lang] || I18N.mr;
+  const data = currentManifest || FALLBACK_MANIFEST;
+  if (!data || !data.version) return;
+  const v = 'v' + String(data.version).replace(/^v/i, '');
+  document.getElementById('badge-ver').textContent = t.badgePrefix + v;
+  document.getElementById('dl-ver').textContent = v;
+  document.getElementById('notes-ver').textContent = v;
+  if (data.download_url) {
+    document.getElementById('btn-download').href = data.download_url;
+  }
+  const rawNotes = data['notes_' + lang] || data.notes_mr || data.notes || '';
+  if (rawNotes) {
+    document.getElementById('notes-box').innerHTML = escHtml(rawNotes).replace(/\n/g, '<br>');
+  }
+  const mb = data.size_bytes ? (data.size_bytes / (1024 * 1024)).toFixed(1) + ' MB' : '-';
+  const shaShort = data.sha256 ? String(data.sha256).slice(0, 24) + '...' : '-';
+  document.getElementById('meta-line').innerHTML =
+    t.dateLbl + ': ' + (data.released_on || '-') + ' &nbsp;|&nbsp; ' + t.sizeLbl + ': ~' + mb +
+    ' &nbsp;|&nbsp; SHA-256: <code>' + shaShort + '</code>';
+}
+
+function applyPageLang(lang) {
+  if (!I18N[lang]) lang = 'mr';
+  const t = I18N[lang];
+  document.documentElement.lang = lang;
+  document.title = t.docTitle;
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+  });
+  document.getElementById('t-brand-title').textContent = t.brandTitle;
+  document.getElementById('t-brand-sub').textContent = t.brandSub;
+  document.getElementById('t-hero-title').textContent = t.heroTitle;
+  document.getElementById('t-hero-desc').textContent = t.heroDesc;
+  document.getElementById('t-dl-lbl').textContent = t.dlLbl;
+  document.getElementById('t-store-btn').textContent = t.storeBtn;
+  document.getElementById('t-warn-box').innerHTML = t.warnBox;
+  document.getElementById('t-feat-heading').textContent = t.featHeading;
+  document.getElementById('features-grid').innerHTML = t.features.map(f =>
+    '<div class="feat-item"><h4>' + escHtml(f[0]) + '</h4><p>' + escHtml(f[1]) + '</p></div>'
+  ).join('');
+  document.getElementById('t-steps-heading').textContent = t.stepsHeading;
+  document.getElementById('t-steps-list').innerHTML = t.stepsHtml;
+  document.getElementById('t-notes-heading').textContent = t.notesHeading;
+  document.getElementById('t-upd-heading').textContent = t.updHeading;
+  document.getElementById('t-upd-desc').innerHTML = t.updDesc;
+  document.getElementById('t-sup-heading').textContent = t.supHeading;
+  document.getElementById('t-sup-desc').textContent = t.supDesc;
+  document.getElementById('t-sup-num').textContent = t.supNum;
+  document.getElementById('t-sup-time').textContent = t.supTime;
+  document.getElementById('t-btn-wa').href = 'https://wa.me/919822681814?text=' + encodeURIComponent(t.waText);
+  document.getElementById('t-btn-call').textContent = t.callBtn;
+  document.getElementById('t-footer').innerHTML =
+    'Designed &amp; Developed by <strong>Search Computers</strong> &nbsp;|&nbsp; Installation &amp; Support (WhatsApp / Call): <strong>9822681814</strong> (' +
+    t.footerTime + ') &nbsp;|&nbsp; GitHub: <code>' + escHtml(REPO_NAME) + '</code>';
+  renderManifestData(lang);
+}
+
+function setPageLang(lang) {
+  if (!I18N[lang]) lang = 'mr';
+  try { localStorage.setItem('uiic_page_lang', lang); } catch {}
+  applyPageLang(lang);
+}
+
+(function initLang() {
+  let initial = 'mr';
+  try {
+    const p = new URLSearchParams(window.location.search).get('lang');
+    const saved = localStorage.getItem('uiic_page_lang');
+    if (p && I18N[p.toLowerCase()]) initial = p.toLowerCase();
+    else if (saved && I18N[saved]) initial = saved;
+  } catch {}
+  applyPageLang(initial);
+})();
+
 fetch('./version.json?t=' + Date.now())
   .then(r => r.ok ? r.json() : FALLBACK_MANIFEST)
   .catch(() => FALLBACK_MANIFEST)
   .then(data => {
-    if (!data || !data.version) return;
-    const v = 'v' + String(data.version).replace(/^v/i, '');
-    document.getElementById('badge-ver').textContent = 'नवीन आवृत्ती: ' + v;
-    document.getElementById('dl-ver').textContent = v;
-    document.getElementById('notes-ver').textContent = v;
-    if (data.download_url) {
-      document.getElementById('btn-download').href = data.download_url;
-    }
-    if (data.notes_mr) {
-      document.getElementById('notes-box').innerHTML = String(data.notes_mr)
-        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>');
-    }
-    const mb = data.size_bytes ? (data.size_bytes / (1024 * 1024)).toFixed(1) + ' MB' : '-';
-    const shaShort = data.sha256 ? String(data.sha256).slice(0, 24) + '...' : '-';
-    document.getElementById('meta-line').innerHTML =
-      'दिनांक: ' + (data.released_on || '-') + ' &nbsp;|&nbsp; आकार: ~' + mb +
-      ' &nbsp;|&nbsp; SHA-256: <code>' + shaShort + '</code>';
+    currentManifest = data || FALLBACK_MANIFEST;
+    renderManifestData(document.documentElement.lang || 'mr');
   });
 </script>
 </body>
