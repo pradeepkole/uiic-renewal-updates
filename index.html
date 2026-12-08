@@ -345,7 +345,6 @@
         <span class="pill" id="badge-ver">नवीन आवृत्ती: v2.2.0</span>
         <span class="pill green" id="t-pill-os">Windows 10 / 11 (64-bit)</span>
         <span class="pill" id="t-pill-py">मराठी • हिन्दी • English</span>
-        <span class="pill" id="t-pill-nopy">No Python Required</span>
       </div>
       <h2 id="t-hero-title">नवीन सॉफ्टवेअर डाउनलोड केंद्र</h2>
       <p id="t-hero-desc" style="margin:0;color:#334155;">
@@ -417,13 +416,12 @@
     </section>
 
     <footer id="t-footer">
-      Designed &amp; Developed by <strong>Search Computers</strong> &nbsp;|&nbsp; Installation &amp; Support (WhatsApp / Call): <strong>9822681814</strong> (वेळ: सकाळी १०:०० ते सायंकाळी ६:००) &nbsp;|&nbsp; GitHub: <code>pradeepkole/uiic-renewal-updates</code>
+      Designed &amp; Developed by <strong>Search Computers</strong> &nbsp;|&nbsp; Installation &amp; Support (WhatsApp / Call): <strong>9822681814</strong> (वेळ: सकाळी १०:०० ते सायंकाळी ६:००)
     </footer>
   </main>
 
 <script>
 const FALLBACK_MANIFEST = {"version": "2.2.0", "released_on": "2026-12-08", "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.0/UIIC_Renewal_Suite_Update.zip", "sha256": "84f00fff4120d91349c71714db12d03577f434a78c15e7173b19fe59c7437520", "size_bytes": 37340820, "notes_mr": "• ३ भाषांमध्ये संपूर्ण सॉफ्टवेअर (मराठी / हिन्दी / English) — भाषा कायम सेव्ह व मुख्य मेनूवरून थेट बदल\n• स्टार्टअप ऑटो-अपडेट सूचना (नवीन अपडेट असल्यास स्क्रीनवर Yes / No विचारते)\n• ३-भाषी WhatsApp मेसेजेस, साधा ४-शीट Excel रिपोर्ट, Dashboard_Guide, HTML पॅनेल व वापरकर्ता पुस्तिका"};
-const REPO_NAME = "pradeepkole/uiic-renewal-updates";
 let currentManifest = FALLBACK_MANIFEST;
 
 const I18N = {
@@ -595,7 +593,7 @@ function applyPageLang(lang) {
   document.getElementById('t-btn-call').textContent = t.callBtn;
   document.getElementById('t-footer').innerHTML =
     'Designed &amp; Developed by <strong>Search Computers</strong> &nbsp;|&nbsp; Installation &amp; Support (WhatsApp / Call): <strong>9822681814</strong> (' +
-    t.footerTime + ') &nbsp;|&nbsp; GitHub: <code>' + escHtml(REPO_NAME) + '</code>';
+    t.footerTime + ')';
   renderManifestData(lang);
 }
 
