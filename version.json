@@ -1,8 +1,8 @@
 {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "released_on": "2026-12-08",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.1/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "86a19fdde314aa45941909ceed6456a9eae3c2eff6cdc99f7939cca65f2ba654",
-  "size_bytes": 37477117,
-  "notes_mr": "• सर्व Windows PC वर विना-SSL त्रुटी सुरक्षित १-क्लिक ऑनलाइन अपडेट (certifi + Windows SChannel सुधारणा)\n• मराठी, हिन्दी आणि English या ३ भाषांत संपूर्ण सॉफ्टवेअर, मेसेजेस, Excel रिपोर्ट व पुस्तिका\n• मुख्य मेनू उघडतानाच नवीन अपडेट तपासणी (Yes/No विचारते)\n• कायमस्वरूपी भाषा जतन (पुन्हा पुन्हा निवडण्याची गरज नाही)"
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.2/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "fe3bfebc98e33fbbf5187ce7210cc64dcb2114f8a65a829955255b39dd089785",
+  "size_bytes": 37480338,
+  "notes_mr": "• एक्सपायरीनंतर +१, +३, +५ व दर ५ दिवसांनी ६० दिवसांपर्यंत Post-Expiry WhatsApp रिमाइंडर्स (दिवसात फक्त १ ताजा मेसेज)\n• आज संपणाऱ्या व मुदत संपलेल्या खुल्या पॉलिस्या फॉलोअप कॉलिंगमध्ये लाल अक्षरात दिसतात\n• सर्व Windows PC वर विना-SSL त्रुटी सुरक्षित १-क्लिक ऑनलाइन अपडेट (certifi + Windows SChannel)\n• मराठी, हिन्दी आणि English या ३ भाषांत संपूर्ण सॉफ्टवेअर, मेसेजेस, Excel रिपोर्ट व पुस्तिका"
 }
