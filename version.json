@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "released_on": "2026-12-07",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.1.0/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "f99e98b0fc796ada786cccca5a7aa95b7d3e53cdf802344dfdaa65c48bacac45",
-  "size_bytes": 37289504,
-  "notes_mr": "• प्रोफेशनल CRM फॉलोअप कॉलिंग (Treeview यादी, प्रोफाईल कार्ड, कॉपी/WhatsApp, रंगीत बटणे व Ctrl+Enter)\n• '🚗 गाडी विकली' (ऐच्छिक नवीन गाडी चौकशी) व '🏢 दुसरीकडे केले' (पुढील वर्ष Recall)\n• ४ स्वच्छ शीट्ससह साधा Excel रिपोर्ट Export, FAILED ऑटो-रीट्राय व निश्चित '🏠 मुख्य मेनू'"
+  "version": "2.2.0",
+  "released_on": "2026-12-08",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.0/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "84f00fff4120d91349c71714db12d03577f434a78c15e7173b19fe59c7437520",
+  "size_bytes": 37340820,
+  "notes_mr": "• ३ भाषांमध्ये संपूर्ण सॉफ्टवेअर (मराठी / हिन्दी / English) — भाषा कायम सेव्ह व मुख्य मेनूवरून थेट बदल\n• स्टार्टअप ऑटो-अपडेट सूचना (नवीन अपडेट असल्यास स्क्रीनवर Yes / No विचारते)\n• ३-भाषी WhatsApp मेसेजेस, साधा ४-शीट Excel रिपोर्ट, Dashboard_Guide, HTML पॅनेल व वापरकर्ता पुस्तिका"
 }
