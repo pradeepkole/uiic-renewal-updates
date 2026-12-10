@@ -1,8 +1,8 @@
 {
-  "version": "2.2.3",
-  "released_on": "2026-12-08",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.3/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "d0728290c8406e4c5f6579b099db6fdfcbd239ecbf4250918f46b177b4dc2610",
-  "size_bytes": 38527171,
-  "notes_mr": "• नवीन पेस्टल रंगीत मुख्य मेनू (मोठे ४४×४४ आयकॉन्स + आज बाकी WhatsApp/कॉल्स/एक्सपायर्ड लाइव्ह पट्टी) व सुटसुटीत फॉलोअप फॉर्म\n• एक्सपायरीनंतर +१, +३, +५ व दर ५ दिवसांनी ६० दिवसांपर्यंत Post-Expiry WhatsApp रिमाइंडर्स (दिवसात फक्त १ ताजा मेसेज)\n• आज संपणाऱ्या व मुदत संपलेल्या खुल्या पॉलिस्या फॉलोअप कॉलिंगमध्ये लाल अक्षरात दिसतात\n• सर्व Windows PC वर विना-SSL त्रुटी सुरक्षित १-क्लिक ऑनलाइन अपडेट (certifi + Windows SChannel)"
+  "version": "2.2.4",
+  "released_on": "2026-12-10",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.4/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "a161c24d9499c7192a3c4ee1be94cbeaa1ceb01d2c8af5ff8050090c36f0d30b",
+  "size_bytes": 38528889,
+  "notes_mr": "• अपडेटनंतर आपोआप विना-लूप रीस्टार्ट सुधारणा (जुने EXE पूर्ण बंद करून SHA-256 पडताळणीसह नवीन आवृत्ती सुरू)\n• नवीन पेस्टल रंगीत मुख्य मेनू (मोठे ४४×४४ आयकॉन्स + आज बाकी WhatsApp/कॉल्स/एक्सपायर्ड लाइव्ह पट्टी) व सुटसुटीत फॉलोअप फॉर्म\n• एक्सपायरीनंतर +१, +३, +५ व दर ५ दिवसांनी ६० दिवसांपर्यंत Post-Expiry WhatsApp रिमाइंडर्स (दिवसात फक्त १ ताजा मेसेज)\n• सर्व Windows PC वर विना-SSL त्रुटी सुरक्षित १-क्लिक ऑनलाइन अपडेट (certifi + Windows SChannel)"
 }
