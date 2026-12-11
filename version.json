@@ -1,8 +1,8 @@
 {
-  "version": "2.2.4",
-  "released_on": "2026-12-10",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.4/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "a161c24d9499c7192a3c4ee1be94cbeaa1ceb01d2c8af5ff8050090c36f0d30b",
-  "size_bytes": 38528889,
-  "notes_mr": "• अपडेटनंतर आपोआप विना-लूप रीस्टार्ट सुधारणा (जुने EXE पूर्ण बंद करून SHA-256 पडताळणीसह नवीन आवृत्ती सुरू)\n• नवीन पेस्टल रंगीत मुख्य मेनू (मोठे ४४×४४ आयकॉन्स + आज बाकी WhatsApp/कॉल्स/एक्सपायर्ड लाइव्ह पट्टी) व सुटसुटीत फॉलोअप फॉर्म\n• एक्सपायरीनंतर +१, +३, +५ व दर ५ दिवसांनी ६० दिवसांपर्यंत Post-Expiry WhatsApp रिमाइंडर्स (दिवसात फक्त १ ताजा मेसेज)\n• सर्व Windows PC वर विना-SSL त्रुटी सुरक्षित १-क्लिक ऑनलाइन अपडेट (certifi + Windows SChannel)"
+  "version": "2.2.5",
+  "released_on": "2026-12-12",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.5/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "1a384b8a5ba49447e21388463c08ea02976e92657539981c57c4cce129dbce7b",
+  "size_bytes": 38530908,
+  "notes_mr": "• Windows 11 वर १-क्लिक ऑनलाइन अपडेटनंतर फाईल न बदलण्याचा व सतत अपडेट दाखवण्याचा बग कायमचा दुरुस्त (PowerShell फ्लॅग व 8.3 शॉर्ट-पाथ फिक्स)\n• अपडेटनंतर जुने EXE पूर्ण बंद होऊन SHA-256 पडताळणी व logs\\update_swap.log सह नवीन आवृत्ती आपोआप सुरू\n• नवीन पेस्टल रंगीत मुख्य मेनू (मोठे ४४×४४ आयकॉन्स + लाइव्ह पट्टी) व सुटसुटीत फॉलोअप फॉर्म\n• एक्सपायरीनंतर ६० दिवसांपर्यंत Post-Expiry WhatsApp रिमाइंडर्स (दिवसात फक्त १ ताजा मेसेज)"
 }
