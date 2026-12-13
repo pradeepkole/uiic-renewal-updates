@@ -1,8 +1,13 @@
 {
-  "version": "2.2.5",
-  "released_on": "2026-12-12",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.5/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "1a384b8a5ba49447e21388463c08ea02976e92657539981c57c4cce129dbce7b",
-  "size_bytes": 38530908,
-  "notes_mr": "• Windows 11 वर १-क्लिक ऑनलाइन अपडेटनंतर फाईल न बदलण्याचा व सतत अपडेट दाखवण्याचा बग कायमचा दुरुस्त (PowerShell फ्लॅग व 8.3 शॉर्ट-पाथ फिक्स)\n• अपडेटनंतर जुने EXE पूर्ण बंद होऊन SHA-256 पडताळणी व logs\\update_swap.log सह नवीन आवृत्ती आपोआप सुरू\n• नवीन पेस्टल रंगीत मुख्य मेनू (मोठे ४४×४४ आयकॉन्स + लाइव्ह पट्टी) व सुटसुटीत फॉलोअप फॉर्म\n• एक्सपायरीनंतर ६० दिवसांपर्यंत Post-Expiry WhatsApp रिमाइंडर्स (दिवसात फक्त १ ताजा मेसेज)"
+  "version": "2.2.6",
+  "released_on": "2026-12-13",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.6/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "8acf0ec553b59c43df9990a9289fa083a141ff446d61f274058960de6bdd14cb",
+  "size_bytes": 23726612,
+  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.6/UIIC_Renewal_Suite_Patch.zip",
+  "patch_sha256": "c9464eb89449fdd96450b210b1c517041502beaf2cadbf0d61a0101d940bad19",
+  "patch_size_bytes": 313326,
+  "min_exe_version": "2.2.6",
+  "patch_py_abi": "3.12",
+  "notes_mr": "• 'Number isn't on WhatsApp' पॉपअप ४–७ सेकंदांत ओळखून OK बटण आपोआप बंद होते व कायमचे NO_WHATSAPP मार्क होते (रिपीट बंद)\n• Preview Today मध्ये '📵 WhatsApp नाही' साठी वेगळे बटण व नंबर कॉपी सुविधा\n• मेसेज पाठवताना ऑटो स्प्लिट-स्क्रीन (डावीकडे WhatsApp ५५% + उजवीकडे लाइव्ह Activity Log ४५%)\n• हलका EXE आणि यापुढील अपडेट्ससाठी फक्त ~१५० KB चे २-सेकंद फास्ट पॅच अपडेट"
 }
