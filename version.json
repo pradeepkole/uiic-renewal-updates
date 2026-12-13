@@ -1,13 +1,13 @@
 {
-  "version": "2.2.6",
+  "version": "2.2.7",
   "released_on": "2026-12-13",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.6/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "8acf0ec553b59c43df9990a9289fa083a141ff446d61f274058960de6bdd14cb",
-  "size_bytes": 23726612,
-  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.6/UIIC_Renewal_Suite_Patch.zip",
-  "patch_sha256": "c9464eb89449fdd96450b210b1c517041502beaf2cadbf0d61a0101d940bad19",
-  "patch_size_bytes": 313326,
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.7/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "9054e2295230e4d31184270eef7f76fd449ffe274322b423c01c7ec4ccd5d18b",
+  "size_bytes": 23729030,
+  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.7/UIIC_Renewal_Suite_Patch.zip",
+  "patch_sha256": "a20b473e441cda841e314c949d07e24db668dfb1edc94ac6216a40ada1e6d565",
+  "patch_size_bytes": 314493,
   "min_exe_version": "2.2.6",
   "patch_py_abi": "3.12",
-  "notes_mr": "• 'Number isn't on WhatsApp' पॉपअप ४–७ सेकंदांत ओळखून OK बटण आपोआप बंद होते व कायमचे NO_WHATSAPP मार्क होते (रिपीट बंद)\n• Preview Today मध्ये '📵 WhatsApp नाही' साठी वेगळे बटण व नंबर कॉपी सुविधा\n• मेसेज पाठवताना ऑटो स्प्लिट-स्क्रीन (डावीकडे WhatsApp ५५% + उजवीकडे लाइव्ह Activity Log ४५%)\n• हलका EXE आणि यापुढील अपडेट्ससाठी फक्त ~१५० KB चे २-सेकंद फास्ट पॅच अपडेट"
+  "notes_mr": "• Preview Today उघडताना मोठ्या Excel फाईलवर अडकण्याचा वेग-दोष दुरुस्त (आता काही सेकंदांत उघडते)\n• 'Number isn't on WhatsApp' पॉपअप ४–७ सेकंदांत ओळखून OK बंद + Preview मध्ये '📵 WhatsApp नाही' वेगळे बटण\n• मेसेज पाठवताना ऑटो स्प्लिट-स्क्रीन (WhatsApp ५५% डावीकडे + Live Activity Log ४५% उजवीकडे)\n• v2.2.6 वापरकर्त्यांसाठी फक्त ~306 KB चा २-सेकंद फास्ट पॅच अपडेट"
 }
