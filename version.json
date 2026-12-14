@@ -1,13 +1,13 @@
 {
-  "version": "2.2.9",
+  "version": "2.2.10",
   "released_on": "2026-12-14",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.9/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "85853561105af39401158537622ea45666604f88ebf9ac590d1be4e55ca43d75",
-  "size_bytes": 23749978,
-  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.9/UIIC_Renewal_Suite_Patch.zip",
-  "patch_sha256": "8d730243a9b4d095bcb8879a35601df080beaa0fa7717662f7864f0d71dc702d",
-  "patch_size_bytes": 335807,
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.10/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "871843daf544539c230ce34734122f5f81c4424cef8a1a7bd7633349bffb5cc4",
+  "size_bytes": 23754797,
+  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.10/UIIC_Renewal_Suite_Patch.zip",
+  "patch_sha256": "ea2ad8bbc2df56dd66d2699b4846fbda310ea65cc3df577182c96680eaee6ba6",
+  "patch_size_bytes": 341026,
   "min_exe_version": "2.2.6",
   "patch_py_abi": "3.12",
-  "notes_mr": "• मोठी डेटा-सुरक्षा व QA सुधारणा: Atomic Excel Save, 'Not Renewed' अचूक ओळख, कॉमा/रुपये प्रीमियम, '0'-मोबाईल व Duplicate-send प्रतिबंध\n• Follow-up स्थिती सुधारल्यास (Undo) WhatsApp पुन्हा सुरू व प्रगत तारीख तपासणी\n• ऑफलाइन LAN शेअर्ड फोल्डर अपडेट ('📁 LAN फोल्डर') व तिन्ही भाषांत पूर्ण UI / HTML संरक्षण"
+  "notes_mr": "• अपडेटनंतरचा Python DLL एरर कायमचा बंद (PyInstaller _PYI_* रि-लाँच सुधारणा)\n• जलद IPv4 GitHub डाउनलोड (curl.exe --ipv4) आणि स्क्रीनवर लाइव्ह वेग (KB/s / MB/s)\n• सर्व Excel/HTML डेटा व लायसन्स सुरक्षित राहून ~300 KB फास्ट पॅच आणि ऑफलाइन LAN फोल्डर अपडेट"
 }
