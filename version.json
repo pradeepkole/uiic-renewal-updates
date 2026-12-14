@@ -1,13 +1,13 @@
 {
-  "version": "2.2.8",
-  "released_on": "2026-12-13",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.8/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "f29f789154aead115eddffe35d04c3251cb8b3f63797b854ae0ba62ce19e3256",
-  "size_bytes": 23733576,
-  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.8/UIIC_Renewal_Suite_Patch.zip",
-  "patch_sha256": "43625fae93f8283a6ed2c2ad993594042cea585286ee5cd09667dd9e431a2275",
-  "patch_size_bytes": 319450,
+  "version": "2.2.9",
+  "released_on": "2026-12-14",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.9/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "85853561105af39401158537622ea45666604f88ebf9ac590d1be4e55ca43d75",
+  "size_bytes": 23749978,
+  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.9/UIIC_Renewal_Suite_Patch.zip",
+  "patch_sha256": "8d730243a9b4d095bcb8879a35601df080beaa0fa7717662f7864f0d71dc702d",
+  "patch_size_bytes": 335807,
   "min_exe_version": "2.2.6",
   "patch_py_abi": "3.12",
-  "notes_mr": "• ऑफलाइन LAN शेअर्ड फोल्डर अपडेट: कोणताही सर्व्हर न चालवता थेट '📁 LAN फोल्डर' (किंवा \\\\SERVER-PC\\UIIC_Updates) वरून १-क्लिक अपडेट\n• Preview Today उघडताना मोठ्या Excel फाईलवर अडकण्याचा वेग-दोष दुरुस्त\n• 'Number isn't on WhatsApp' पॉपअप ऑटो-बंद, '📵 WhatsApp नाही' टॅब व ऑटो स्प्लिट-स्क्रीन"
+  "notes_mr": "• मोठी डेटा-सुरक्षा व QA सुधारणा: Atomic Excel Save, 'Not Renewed' अचूक ओळख, कॉमा/रुपये प्रीमियम, '0'-मोबाईल व Duplicate-send प्रतिबंध\n• Follow-up स्थिती सुधारल्यास (Undo) WhatsApp पुन्हा सुरू व प्रगत तारीख तपासणी\n• ऑफलाइन LAN शेअर्ड फोल्डर अपडेट ('📁 LAN फोल्डर') व तिन्ही भाषांत पूर्ण UI / HTML संरक्षण"
 }
