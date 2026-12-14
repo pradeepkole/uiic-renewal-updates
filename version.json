@@ -1,13 +1,13 @@
 {
-  "version": "2.2.10",
+  "version": "2.2.11",
   "released_on": "2026-12-14",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.10/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "871843daf544539c230ce34734122f5f81c4424cef8a1a7bd7633349bffb5cc4",
-  "size_bytes": 23754797,
-  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.10/UIIC_Renewal_Suite_Patch.zip",
-  "patch_sha256": "ea2ad8bbc2df56dd66d2699b4846fbda310ea65cc3df577182c96680eaee6ba6",
-  "patch_size_bytes": 341026,
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.11/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "8270702d1c30df3781bd9599abee77241a7691436e847aa7841c367cfb467f5c",
+  "size_bytes": 23762093,
+  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.11/UIIC_Renewal_Suite_Patch.zip",
+  "patch_sha256": "f1dc97a2a4da03e57ced1684aecb93ad3156e3cb9100f2e1b7ebeb0907cb9e60",
+  "patch_size_bytes": 347877,
   "min_exe_version": "2.2.6",
   "patch_py_abi": "3.12",
-  "notes_mr": "• अपडेटनंतरचा Python DLL एरर कायमचा बंद (PyInstaller _PYI_* रि-लाँच सुधारणा)\n• जलद IPv4 GitHub डाउनलोड (curl.exe --ipv4) आणि स्क्रीनवर लाइव्ह वेग (KB/s / MB/s)\n• सर्व Excel/HTML डेटा व लायसन्स सुरक्षित राहून ~300 KB फास्ट पॅच आणि ऑफलाइन LAN फोल्डर अपडेट"
+  "notes_mr": "• NO_WHATSAPP जलद ओळख: WhatsApp उघडे असताना अनावश्यक ३-मिनिटे प्रतीक्षा बंद; WinUI/top-level पॉपअप जलद बंद करून NO_WHATSAPP नोंद\n• ऑटो-शेड्यूल सुरक्षा: सिंगल-इन्स्टन्स लॉक, MultipleInstances IgnoreNew नियम व कोपऱ्यात '⏹️ आत्ताच थांबवा' पट्टी\n• जलद IPv4 डाउनलोड (curl.exe --ipv4) व विना-एरर रि-लाँचसह ~340 KB फास्ट पॅच"
 }
