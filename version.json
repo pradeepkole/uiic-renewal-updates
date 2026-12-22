@@ -1,16 +1,16 @@
 {
-  "version": "2.2.12",
+  "version": "2.2.13",
   "released_on": "2026-12-22",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.12/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "0d02c6d2c7ecc0dac67fd116cdd556d60c6f567513bb945c314718bf3045a641",
-  "size_bytes": 23802824,
-  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.12/UIIC_Renewal_Suite_Patch.zip",
-  "patch_sha256": "e66dc030d5e2822769e2a25673b320ee7ef7aeebf8e14fd07f87c5ffa7c171ec",
-  "patch_size_bytes": 379219,
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.13/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "0a03ee8c928ea67cb6789b981383e41e533d3ac1c4be01b57e75d6f6c4a9c7c8",
+  "size_bytes": 23822024,
+  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.13/UIIC_Renewal_Suite_Patch.zip",
+  "patch_sha256": "d1063d55d41e63c2e38da84a0068fd801bc8d51bb6a77fe2e2b8073dd61e3662",
+  "patch_size_bytes": 399006,
   "min_exe_version": "2.2.6",
   "patch_py_abi": "3.12",
-  "notes_mr": "• पहिल्याच प्रयत्नात यशस्वी मेसेज (v2.2.12): WhatsApp Sync किंवा नवीन 30D नंबरची पहिली लिंक मिस झाल्यास १२ सेकंदांनी आपोआप इन-प्लेस री-ओपन + मेसेज बॉक्स फोकस\n• WebView2 WhatsApp (whatsapp.root.exe) साठी अचूक NO_WHATSAPP पॉपअप ओळख: नॉन-WhatsApp नंबर तात्काळ बंद व कायमचे मार्क\n• Windows Setup Installer (UIIC_Renewal_Suite_Setup.exe), जलद IPv4 डाउनलोड आणि ~350 KB फास्ट पॅच",
-  "installer_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.12/UIIC_Renewal_Suite_Setup.exe",
-  "installer_sha256": "f7a095f313537ac1cb2a199c7490156a762c952ee09fe9bff46c1b4d53a3794c",
-  "installer_size_bytes": 25661181
+  "notes_mr": "• WebView2 WhatsApp साठी Windows 11 ऑफलाइन OCR + OK-बटण ऑटो-क्लिक (पुन्हा Retry व अडकलेले पॉपअप कायमचे बंद)\n• NO_WHATSAPP ग्राहक आपोआप 'फॉलोअप कॉलिंग (आजचे)' यादीत + नवीन WhatsApp नंबर सेव्हची १-क्लिक सोय\n• प्रत्येक रेकॉर्ड, Excel व रिपोर्टमध्ये कॉलिंग व WhatsApp दोन्ही नंबर्स वेगळे सुरक्षित",
+  "installer_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.13/UIIC_Renewal_Suite_Setup.exe",
+  "installer_sha256": "6bfdb1898128b55831d06dd38a6cf4eb7bdb4802374d8c2022d0d2398bbaa0de",
+  "installer_size_bytes": 25679895
 }
