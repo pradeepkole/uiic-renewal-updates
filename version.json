@@ -1,16 +1,16 @@
 {
-  "version": "2.2.11",
-  "released_on": "2026-12-21",
-  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.11/UIIC_Renewal_Suite_Update.zip",
-  "sha256": "8270702d1c30df3781bd9599abee77241a7691436e847aa7841c367cfb467f5c",
-  "size_bytes": 23762093,
-  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.11/UIIC_Renewal_Suite_Patch.zip",
-  "patch_sha256": "f1dc97a2a4da03e57ced1684aecb93ad3156e3cb9100f2e1b7ebeb0907cb9e60",
-  "patch_size_bytes": 347877,
+  "version": "2.2.12",
+  "released_on": "2026-12-22",
+  "download_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.12/UIIC_Renewal_Suite_Update.zip",
+  "sha256": "0d02c6d2c7ecc0dac67fd116cdd556d60c6f567513bb945c314718bf3045a641",
+  "size_bytes": 23802824,
+  "patch_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.12/UIIC_Renewal_Suite_Patch.zip",
+  "patch_sha256": "e66dc030d5e2822769e2a25673b320ee7ef7aeebf8e14fd07f87c5ffa7c171ec",
+  "patch_size_bytes": 379219,
   "min_exe_version": "2.2.6",
   "patch_py_abi": "3.12",
-  "notes_mr": "• NO_WHATSAPP जलद ओळख: WhatsApp उघडे असताना अनावश्यक ३-मिनिटे प्रतीक्षा बंद; WinUI/top-level पॉपअप जलद बंद करून NO_WHATSAPP नोंद\n• ऑटो-शेड्यूल सुरक्षा: सिंगल-इन्स्टन्स लॉक, MultipleInstances IgnoreNew नियम व कोपऱ्यात '⏹️ आत्ताच थांबवा' पट्टी\n• जलद IPv4 डाउनलोड (curl.exe --ipv4) व विना-एरर रि-लाँचसह ~340 KB फास्ट पॅच",
-  "installer_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.11/UIIC_Renewal_Suite_Setup.exe",
-  "installer_sha256": "2f4ab4669c20d7b5530dc4b45a77ea69e3c6707d7b3493ffc0c800e0b205327b",
-  "installer_size_bytes": 25649432
+  "notes_mr": "• पहिल्याच प्रयत्नात यशस्वी मेसेज (v2.2.12): WhatsApp Sync किंवा नवीन 30D नंबरची पहिली लिंक मिस झाल्यास १२ सेकंदांनी आपोआप इन-प्लेस री-ओपन + मेसेज बॉक्स फोकस\n• WebView2 WhatsApp (whatsapp.root.exe) साठी अचूक NO_WHATSAPP पॉपअप ओळख: नॉन-WhatsApp नंबर तात्काळ बंद व कायमचे मार्क\n• Windows Setup Installer (UIIC_Renewal_Suite_Setup.exe), जलद IPv4 डाउनलोड आणि ~350 KB फास्ट पॅच",
+  "installer_url": "https://github.com/pradeepkole/uiic-renewal-updates/releases/download/v2.2.12/UIIC_Renewal_Suite_Setup.exe",
+  "installer_sha256": "f7a095f313537ac1cb2a199c7490156a762c952ee09fe9bff46c1b4d53a3794c",
+  "installer_size_bytes": 25661181
 }
